@@ -78,13 +78,14 @@ Lorem eius ullam vero sequi exercitationem maiores nam possimus. Perspiciatis te
 
 ## :memo: Documentation
 
-### `wrapText(input, width)` <sup><small><kbd>function</kbd></small></sup>
+### `wrapText(input, width, lineBreak)` <sup><small><kbd>function</kbd></small></sup>
 
 Wrap text by a given width.
 
 #### Params
 - **String** `input`: The input text.
 - **Number** `width`: The wrapping width.
+- **String** `lineBreak`: The string used to join the wrapped lines (default: `"\n"`).
 
 #### Return
 - **String** The wrapped text.

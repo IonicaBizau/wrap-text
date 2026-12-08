@@ -53,3 +53,7 @@ Lorem eius ullam vero sequi exercitationem maiores nam possimus. Perspiciatis te
 // maiores nam possimus. Perspiciatis tempore magnam
 // nostrum expedita blanditiis quas laboriosam ipsam
 // corporis. Est quasi ullam vero laborum perspiciatis
+
+// Custom line break
+console.log(wrapText("Lorem vitae quasi quaerat et consectetur quis ea!", 20, "<br>"));
+// => Lorem vitae quasi<br>quaerat et<br>consectetur quis ea!
